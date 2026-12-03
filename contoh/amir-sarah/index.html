@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jemputan Perkahwinan Amir &amp; Sarah</title>
+  <style>
+    /* CSS = rupa halaman: warna, saiz, susunan */
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background: #fdf6ee;
+      color: #3b2f2f;
+      text-align: center;
+    }
+    .kad {
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    h1 { font-size: 2.2rem; margin: 10px 0; }
+    .kecil { letter-spacing: 3px; text-transform: uppercase; font-size: 0.8rem; }
+    .butiran { margin: 24px 0; line-height: 1.8; }
+    .butang {
+      display: inline-block;
+      background: #b5651d;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      border: none;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    form { margin-top: 30px; text-align: left; }
+    label { display: block; margin-top: 14px; }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      box-sizing: border-box;
+      font-size: 1rem;
+    }
+    form .butang { margin-top: 20px; width: 100%; }
+  </style>
+</head>
+<body>
+  <!-- HTML = struktur halaman -->
+  <div class="kad">
+    <p class="kecil">Walimatulurus</p>
+    <h1>Amir &amp; Sarah</h1>
+    <p>Dengan segala hormatnya menjemput anda ke majlis perkahwinan kami</p>
+
+    <div class="butiran">
+      <strong>Sabtu, 20 Disember 2026</strong><br>
+      12.00 tengah hari - 4.00 petang<br>
+      Dewan Seri Menanti, Johor Bahru
+    </div>
+
+    <!-- Tukar pautan ini kepada pautan Google Maps lokasi sebenar -->
+    <a class="butang" href="https://maps.google.com" target="_blank">Lihat Lokasi</a>
+
+    <h2>RSVP</h2>
+    <!-- Borang ini belum menyimpan data. Kita sambung ke pangkalan data di fasa 5. -->
+    <form>
+      <label>Nama
+        <input type="text" name="nama" required>
+      </label>
+      <label>Kehadiran
+        <select name="hadir">
+          <option>Hadir</option>
+          <option>Tidak hadir</option>
+        </select>
+      </label>
+      <label>Bilangan orang
+        <input type="number" name="bilangan" min="1" value="1">
+      </label>
+      <button class="butang" type="submit">Hantar</button>
+    </form>
+  </div>
+</body>
+</html>
