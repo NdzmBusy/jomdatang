@@ -1,82 +1,597 @@
 <!DOCTYPE html>
 <html lang="ms">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jemputan Perkahwinan Amir &amp; Sarah</title>
-  <style>
-    /* CSS = rupa halaman: warna, saiz, susunan */
-    body {
-      margin: 0;
-      font-family: Georgia, serif;
-      background: #fdf6ee;
-      color: #3b2f2f;
-      text-align: center;
-    }
-    .kad {
-      max-width: 480px;
-      margin: 0 auto;
-      padding: 40px 20px;
-    }
-    h1 { font-size: 2.2rem; margin: 10px 0; }
-    .kecil { letter-spacing: 3px; text-transform: uppercase; font-size: 0.8rem; }
-    .butiran { margin: 24px 0; line-height: 1.8; }
-    .butang {
-      display: inline-block;
-      background: #b5651d;
-      color: white;
-      padding: 12px 24px;
-      border-radius: 8px;
-      text-decoration: none;
-      border: none;
-      font-size: 1rem;
-      cursor: pointer;
-    }
-    form { margin-top: 30px; text-align: left; }
-    label { display: block; margin-top: 14px; }
-    input, select {
-      width: 100%;
-      padding: 10px;
-      margin-top: 6px;
-      box-sizing: border-box;
-      font-size: 1rem;
-    }
-    form .butang { margin-top: 20px; width: 100%; }
-  </style>
+  <title>Jom Datang · Kad Kahwin Digital</title>
+  <meta name="description" content="Kad kahwin digital dengan RSVP dalam talian, peta lokasi dan satu pautan untuk dikongsi di WhatsApp. Pilih tema, isi maklumat majlis, terus kongsi.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="assets/icons/icon-96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="assets/icons/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Pratonton pautan (WhatsApp, Facebook, X). TUKAR og:image dan twitter:image kepada
+       alamat penuh (https://domain-anda/assets/img/og-jomdatang.jpg) bila laman sudah online. -->
+  <meta property="og:title" content="Jom Datang · Kad Kahwin Digital">
+  <meta property="og:description" content="Kad kahwin digital dengan RSVP dalam talian, peta lokasi dan satu pautan untuk dikongsi di WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Jom Datang">
+  <meta property="og:image" content="assets/img/og-jomdatang.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tak Sempat Edar Kad? Biar Jom Datang yang jemput. Anda fokus majlis.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="assets/img/og-jomdatang.jpg">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
 </head>
 <body>
-  <!-- HTML = struktur halaman -->
-  <div class="kad">
-    <p class="kecil">Walimatulurus</p>
-    <h1>Amir &amp; Sarah</h1>
-    <p>Dengan segala hormatnya menjemput anda ke majlis perkahwinan kami</p>
+<!-- Logo Jom Datang (ditakrif sekali, digunakan di navigasi dan footer) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><g id="logo-jd"><path fill="#f86517" fill-rule="evenodd" transform="translate(0 -1595)" d="M260 0H1890A260 260 0 0 1 2150 260V1440A260 260 0 0 1 1890 1700H260A260 260 0 0 1 0 1440V260A260 260 0 0 1 260 0ZM344 267.9L1075 913.9L1806 267.9L1806 548.1L1075 1194.1L344 548.1Z"/><path fill="currentColor" transform="translate(2630 0)" d="M528.39892578125 20.0Q389.59918212890625 20.0 270.4995422363281 -28.899932861328125Q151.39990234375 -77.79986572265625 79.3001708984375 -179.99957275390625Q7.200439453125 -282.19927978515625 7.200439453125 -442.798583984375V-454.39892578125H365.9976806640625V-442.798583984375Q365.9976806640625 -385.39849853515625 385.8978576660156 -345.098388671875Q405.79803466796875 -304.79827880859375 442.3983154296875 -283.9981994628906Q478.99859619140625 -263.1981201171875 528.39892578125 -263.1981201171875Q579.9993286132812 -263.1981201171875 616.099609375 -285.29827880859375Q652.1998901367188 -307.3984375 670.7000427246094 -351.2987365722656Q689.2001953125 -395.19903564453125 689.2001953125 -459.199462890625V-1490.0H1043.5975341796875V-459.199462890625Q1043.5975341796875 -314.79949951171875 980.7976989746094 -206.89962768554688Q917.9978637695312 -98.999755859375 802.1981811523438 -39.4998779296875Q686.3984985351562 20.0 528.39892578125 20.0ZM1906.5993041992188 20.0Q1706.199462890625 20.0 1544.7996520996094 -69.00006103515625Q1383.3998413085938 -158.0001220703125 1289.4999694824219 -328.70013427734375Q1195.60009765625 -499.400146484375 1195.60009765625 -744.0Q1195.60009765625 -990.3998413085938 1289.4999694824219 -1161.599853515625Q1383.3998413085938 -1332.7998657226562 1544.7996520996094 -1421.3999328613281Q1706.199462890625 -1510.0 1906.5993041992188 -1510.0Q2107.1991577148438 -1510.0 2267.9989624023438 -1421.3999328613281Q2428.7987670898438 -1332.7998657226562 2522.9986267089844 -1161.599853515625Q2617.198486328125 -990.3998413085938 2617.198486328125 -744.0Q2617.198486328125 -498.60015869140625 2522.9986267089844 -327.900146484375Q2428.7987670898438 -157.20013427734375 2267.9989624023438 -68.60006713867188Q2107.1991577148438 20.0 1906.5993041992188 20.0ZM1906.5993041992188 -295.19775390625Q2014.3997192382812 -295.19775390625 2091.1002197265625 -346.89801025390625Q2167.8007202148438 -398.5982666015625 2208.7010803222656 -498.79876708984375Q2249.6014404296875 -598.999267578125 2249.6014404296875 -744.0Q2249.6014404296875 -890.000732421875 2208.7010803222656 -990.7012329101562Q2167.8007202148438 -1091.4017333984375 2091.1002197265625 -1143.1019897460938Q2014.3997192382812 -1194.80224609375 1906.5993041992188 -1194.80224609375Q1799.598876953125 -1194.80224609375 1722.7983703613281 -1143.1019897460938Q1645.9978637695312 -1091.4017333984375 1604.5975036621094 -990.7012329101562Q1563.1971435546875 -890.000732421875 1563.1971435546875 -744.0Q1563.1971435546875 -598.999267578125 1604.5975036621094 -498.79876708984375Q1645.9978637695312 -398.5982666015625 1722.7983703613281 -346.89801025390625Q1799.598876953125 -295.19775390625 1906.5993041992188 -295.19775390625ZM2769.000732421875 -1490.0H3215.397216796875L3593.399169921875 -567.59521484375H3609.7991943359375L3989.401123046875 -1490.0H4435.597717285156V0.0H4083.400390625V-916.0032958984375H4072.600341796875L3713.1986694335938 -9.599853515625H3488.7996215820312L3132.197998046875 -919.2032470703125H3119.7979736328125V0.0H2769.000732421875ZM5539.1993408203125 0.0H5141.199951171875V-307.19775390625H5523.9993896484375Q5649.80029296875 -307.19775390625 5736.900817871094 -349.398193359375Q5824.0013427734375 -391.5986328125 5868.801574707031 -487.9991760253906Q5913.601806640625 -584.3997192382812 5913.601806640625 -744.800048828125Q5913.601806640625 -905.600341796875 5868.601593017578 -1001.7008666992188Q5823.601379394531 -1097.8013916015625 5735.300933837891 -1140.3018188476562Q5647.00048828125 -1182.80224609375 5518.3997802734375 -1182.80224609375H5134.7999267578125V-1490.0H5538.399658203125Q5765.799499511719 -1490.0 5930.299346923828 -1400.6000061035156Q6094.7991943359375 -1311.2000122070312 6183.999084472656 -1144.3000183105469Q6273.198974609375 -977.4000244140625 6273.198974609375 -744.800048828125Q6273.198974609375 -512.6000366210938 6184.199066162109 -345.5000305175781Q6095.199157714844 -178.4000244140625 5930.699249267578 -89.20001220703125Q5766.1993408203125 0.0 5539.1993408203125 0.0ZM5347.197998046875 -1490.0V0.0H4988.000732421875V-1490.0ZM6668.19677734375 0.0H6281.3997802734375L6784.6004638671875 -1490.0H7263.39599609375L7766.1966552734375 0.0H7379.7996826171875L7029.7982177734375 -1114.8021240234375H7017.7982177734375ZM6618.1986083984375 -586.7999267578125H7426.597900390625V-313.20166015625H6618.1986083984375ZM7634.6002197265625 -1197.2020263671875V-1490.0H8893.398071289062V-1197.2020263671875H8441.397827148438V0.0H8087.00048828125V-1197.2020263671875ZM9148.19677734375 0.0H8761.399780273438L9264.600463867188 -1490.0H9743.39599609375L10246.196655273438 0.0H9859.799682617188L9509.798217773438 -1114.8021240234375H9497.798217773438ZM9098.198608398438 -586.7999267578125H9906.597900390625V-313.20166015625H9098.198608398438ZM11616.199462890625 -1490.0V0.0H11311.801391601562L10719.398071289062 -859.604736328125H10708.197998046875V0.0H10349.000732421875V-1490.0H10658.998657226562L11244.602172851562 -631.59521484375H11257.002197265625V-1490.0ZM12484.399291992188 20.0Q12271.199523925781 20.0 12109.69970703125 -72.60000610351562Q11948.199890136719 -165.20001220703125 11857.899993896484 -336.3000183105469Q11767.60009765625 -507.4000244140625 11767.60009765625 -742.4000244140625Q11767.60009765625 -986.39990234375 11863.099914550781 -1157.9999084472656Q11958.599731445312 -1329.5999145507812 12119.99951171875 -1419.7999572753906Q12281.399291992188 -1510.0 12480.399169921875 -1510.0Q12609.598999023438 -1510.0 12720.798858642578 -1473.0000305175781Q12831.998718261719 -1436.0000610351562 12918.398620605469 -1367.8001098632812Q13004.798522949219 -1299.6001586914062 13058.298522949219 -1207.0002136230469Q13111.798522949219 -1114.4002685546875 13125.5986328125 -1003.2003173828125H12762.001342773438Q12750.001159667969 -1048.4007568359375 12725.900939941406 -1084.1011047363281Q12701.800720214844 -1119.8014526367188 12666.60043334961 -1144.501708984375Q12631.400146484375 -1169.2019653320312 12586.399810791016 -1182.0021057128906Q12541.399475097656 -1194.80224609375 12486.799072265625 -1194.80224609375Q12379.598693847656 -1194.80224609375 12300.298248291016 -1142.302001953125Q12220.997802734375 -1089.8017578125 12178.097473144531 -989.5012512207031Q12135.197143554688 -889.2007446289062 12135.197143554688 -747.199951171875Q12135.197143554688 -603.7991943359375 12176.997497558594 -502.7987060546875Q12218.7978515625 -401.7982177734375 12297.398345947266 -348.49798583984375Q12375.998840332031 -295.19775390625 12487.599243164062 -295.19775390625Q12586.799682617188 -295.19775390625 12655.400115966797 -327.798095703125Q12724.000549316406 -360.3984375 12759.400848388672 -420.09906005859375Q12794.801147460938 -479.7996826171875 12794.801147460938 -560.800537109375L12862.0009765625 -552.00048828125H12500.399658203125V-814.39892578125H13141.99853515625V-617.5994873046875Q13141.99853515625 -417.5997314453125 13057.5986328125 -274.89984130859375Q12973.19873046875 -132.199951171875 12824.498901367188 -56.0999755859375Q12675.799072265625 20.0 12484.399291992188 20.0Z"/></g></defs></svg>
 
-    <div class="butiran">
-      <strong>Sabtu, 20 Disember 2026</strong><br>
-      12.00 tengah hari - 4.00 petang<br>
-      Dewan Seri Menanti, Johor Bahru
-    </div>
-
-    <!-- Tukar pautan ini kepada pautan Google Maps lokasi sebenar -->
-    <a class="butang" href="https://maps.google.com" target="_blank">Lihat Lokasi</a>
-
-    <h2>RSVP</h2>
-    <!-- Borang ini belum menyimpan data. Kita sambung ke pangkalan data di fasa 5. -->
-    <form>
-      <label>Nama
-        <input type="text" name="nama" required>
-      </label>
-      <label>Kehadiran
-        <select name="hadir">
-          <option>Hadir</option>
-          <option>Tidak hadir</option>
-        </select>
-      </label>
-      <label>Bilangan orang
-        <input type="number" name="bilangan" min="1" value="1">
-      </label>
-      <button class="butang" type="submit">Hantar</button>
-    </form>
+<!-- ============ NAVIGASI ============ -->
+<header class="nav"><div class="wrap">
+  <a class="logo" href="./"><svg viewBox="0 -1640 15842 1790" role="img" aria-label="Jom Datang"><use href="#logo-jd"></use></svg></a>
+  <ul class="menu k-menu">
+    <li><a href="./"><svg class="k-si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"></path><path d="M5 9v11h14V9"></path><path d="M10 20v-6h4v6"></path></svg>Utama</a></li>
+    <li><a href="#tema">Tema</a></li>
+    <li><a href="#offer">Harga</a></li>
+  </ul>
+  <div class="nav-right">
+    <span class="k-ndiv hide-m" aria-hidden="true"></span>
+    <a class="k-cart hide-m" href="#offer" aria-label="Pakej &amp; harga"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"></circle><circle cx="18" cy="20" r="1.5"></circle><path d="M2 3h3l2.6 12.2a1.5 1.5 0 0 0 1.5 1.2h8.7a1.5 1.5 0 0 0 1.5-1.2L21 7H6.2"></path></svg></a>
+    <a class="btn btn-red nav-cta hide-m" href="#offer"><span>Tempah</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+    <button class="btn btn-white burger" type="button" style="height:40px" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
   </div>
+</div></header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Menu">
+  <a href="./">Utama</a>
+  <a href="#tema">Tema</a>
+  <a href="#offer">Harga</a>
+  <a href="#offer">Tempah</a>
+</nav>
+
+<main class="shell" id="main">
+
+<!-- ============ HERO ============ -->
+<section class="ml-hero-wrap"><div class="g2-dark ml-hero">
+  <i class="g2-dots"></i><i class="g2-grain"></i><div class="g2-glow"><i></i></div>
+  <div class="ml-hero-in">
+    <div class="ml-hero-eb g2-rise"><p class="g2-eb">KAD KAHWIN ALA BARU</p></div>
+    <h1 class="g2-rise" style="--d:.05s">Tak Sempat Edar Kad?<br>Biar kami jemput.<br><span class="red">Anda fokus majlis.</span></h1>
+    <p class="g2-lead g2-rise" style="--d:.12s">Untuk bakal pengantin dan keluarga yang mahu kad jemputan cantik, RSVP tersusun dan lokasi yang jelas, tanpa cetak dan pos satu-satu.</p>
+    <div class="g2-ticks g2-rise" style="--d:.18s">
+      <span><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>RSVP dalam talian</span>
+      <span><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>Peta Google Maps &amp; Waze</span>
+      <span><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>Kongsi di WhatsApp</span>
+    </div>
+    <div class="g2-rise" style="--d:.24s"><a class="g2-btn g2-btn-red lg" href="#offer">Tempah Kad · RM49 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+    <div class="g2-rise" style="--d:.3s"><div class="g2-trust on-dark">
+      <div class="avatars" aria-hidden="true">
+        <span class="k-own" style="background:#d9622b">A</span>
+        <span class="k-own" style="background:#b85f78">S</span>
+        <span class="k-own" style="background:#5e7d55">N</span>
+        <span class="k-own" style="background:#7d68ad">H</span>
+      </div>
+      <div><div class="g2-trust-r"><span class="g2-stars red"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg></span><b>“Jom datang!”</b></div><small>– satu pautan untuk semua tetamu</small></div>
+    </div></div>
+  </div>
+  <div class="k-hero-vid g2-rise" style="--d:.36s">
+    <video data-autoplay muted loop playsinline preload="none" poster="assets/video/hero-poster.jpg" aria-label="Video promo kad kahwin digital Jom Datang"><source src="assets/video/hero.mp4" type="video/mp4"></video>
+  </div>
+</div></section>
+
+<!-- ============ JENIS MAJLIS (jalur logo) ============ -->
+<section class="g2-logos" aria-label="Jenis majlis">
+  <div class="k-lmq" aria-hidden="true"><div class="k-lrow k-l1"><div class="k-ltrack">
+    <div class="k-lset">
+      <img loading="lazy" decoding="async" class="k-client k-walimatulurus" src="assets/img/majlis/walimatulurus.svg" alt="">
+      <img loading="lazy" decoding="async" class="k-client k-akad-nikah" src="assets/img/majlis/akad-nikah.svg" alt="">
+      <img loading="lazy" decoding="async" class="k-client k-bertunang" src="assets/img/majlis/bertunang.svg" alt="">
+      <img loading="lazy" decoding="async" class="k-client k-bertandang" src="assets/img/majlis/bertandang.svg" alt="">
+      <img loading="lazy" decoding="async" class="k-client k-aqiqah" src="assets/img/majlis/aqiqah.svg" alt="">
+      <img loading="lazy" decoding="async" class="k-client k-hari-jadi" src="assets/img/majlis/hari-jadi.svg" alt="">
+      <img loading="lazy" decoding="async" class="k-client k-kesyukuran" src="assets/img/majlis/kesyukuran.svg" alt="">
+    </div>
+    <div class="k-lset">
+      <img loading="lazy" decoding="async" class="k-client k-walimatulurus" src="assets/img/majlis/walimatulurus.svg" alt="">
+      <img loading="lazy" decoding="async" class="k-client k-akad-nikah" src="assets/img/majlis/akad-nikah.svg" alt="">
+      <img loading="lazy" decoding="async" class="k-client k-bertunang" src="assets/img/majlis/bertunang.svg" alt="">
+      <img loading="lazy" decoding="async" class="k-client k-bertandang" src="assets/img/majlis/bertandang.svg" alt="">
+      <img loading="lazy" decoding="async" class="k-client k-aqiqah" src="assets/img/majlis/aqiqah.svg" alt="">
+      <img loading="lazy" decoding="async" class="k-client k-hari-jadi" src="assets/img/majlis/hari-jadi.svg" alt="">
+      <img loading="lazy" decoding="async" class="k-client k-kesyukuran" src="assets/img/majlis/kesyukuran.svg" alt="">
+    </div>
+  </div></div></div>
+  <div class="logos">
+    <span><img loading="lazy" decoding="async" class="k-client k-walimatulurus" src="assets/img/majlis/walimatulurus.svg" alt="Walimatulurus"></span>
+    <span><img loading="lazy" decoding="async" class="k-client k-akad-nikah" src="assets/img/majlis/akad-nikah.svg" alt="Akad Nikah"></span>
+    <span><img loading="lazy" decoding="async" class="k-client k-bertunang" src="assets/img/majlis/bertunang.svg" alt="Bertunang"></span>
+    <span><img loading="lazy" decoding="async" class="k-client k-bertandang" src="assets/img/majlis/bertandang.svg" alt="Majlis Bertandang"></span>
+    <span><img loading="lazy" decoding="async" class="k-client k-aqiqah" src="assets/img/majlis/aqiqah.svg" alt="Aqiqah"></span>
+    <span><img loading="lazy" decoding="async" class="k-client k-hari-jadi" src="assets/img/majlis/hari-jadi.svg" alt="Hari Jadi"></span>
+    <span><img loading="lazy" decoding="async" class="k-client k-kesyukuran" src="assets/img/majlis/kesyukuran.svg" alt="Kesyukuran"></span>
+  </div>
+</section>
+
+<!-- ============ KENAPA KAD DIGITAL ============ -->
+<section class="wa wa-panel wa-white wa-stall">
+  <div class="wa-c">
+    <p class="wa-eye">kenapa kad digital</p>
+    <h2 class="wa-h k-pun">Ya kad yang anda tengok tadi <br class="k-wide"><span class="wa-red">pun <br class="k-ph">100% dibuat guna Jom Datang.</span></h2>
+  </div>
+  <div class="wa-cmp">
+    <div class="wa-cmp-row"><p class="wa-cmp-bad"><span class="wa-x">×</span>Kad cetak, kos mahal &amp; lambat siap</p><span class="wa-cmp-arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4l8 8-8 8"></path></svg></span><div class="wa-cmp-good"><span class="wa-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>Kad digital, siap cepat &amp; jimat kos</div></div>
+    <div class="wa-cmp-row"><p class="wa-cmp-bad"><span class="wa-x">×</span>Tetamu senyap, susah nak kira RSVP</p><span class="wa-cmp-arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4l8 8-8 8"></path></svg></span><div class="wa-cmp-good"><span class="wa-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>RSVP masuk terus, senang kira tetamu</div></div>
+    <div class="wa-cmp-row"><p class="wa-cmp-bad"><span class="wa-x">×</span>Tetamu sesat cari dewan</p><span class="wa-cmp-arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4l8 8-8 8"></path></svg></span><div class="wa-cmp-good"><span class="wa-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>Peta Google Maps &amp; Waze terus dalam kad</div></div>
+  </div>
+  <p class="wa-foot2"><span>Sampai bila nak lipat kad dan tulis nama tetamu satu-satu.</span><br>Zaman dah berubah, ini masa untuk ubah cara kita menjemput.</p>
+</section>
+
+<!-- ============ MESRA PENGGUNA ============ -->
+<div class="cp"><section class="cp-s00"><div class="cp-hero">
+  <i class="cp-hero-fade"></i><i class="cp-grain"></i>
+  <div class="cp-hero-copy">
+    <p class="cp-eye cp-eye-w">Mesra Pengguna</p>
+    <h2>Hanya isi <span class="nw">nama, tarikh dan lokasi,</span> <span class="red">kad siap macam pro.</span></h2>
+    <p class="cp-hero-lead">Dulu nak kad cantik kena cari pereka, tunggu kad siap dicetak, bayar pos, dan kejar tetamu seorang demi seorang untuk RSVP.</p>
+    <div class="cp-hero-ticks">
+      <span><span class="cp-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>Tak perlu pandai design</span>
+      <span><span class="cp-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>Dari pilih tema sampai kongsi</span>
+      <span><span class="cp-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>Gaya anda, bukan template biasa</span>
+    </div>
+    <div class="cp-hero-cta"><a class="cp-btn cp-btn-red cp-btn-xl" href="#contoh-kad">Lihat Contoh Kad PERCUMA <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></a></div>
+  </div>
+  <div class="cp-hero-img slot k-own">
+    <img loading="lazy" decoding="async" class="k-desk" src="assets/img/meja.jpg" srcset="assets/img/meja-800.jpg 800w, assets/img/meja-1280.jpg 1280w, assets/img/meja.jpg 1500w" sizes="(max-width: 1024px) 100vw, 50vw" alt="Kad kahwin Jom Datang dalam pelbagai warna di atas meja, bersama telefon yang memaparkan borang RSVP">
+  </div>
+</div></section></div>
+
+<!-- ============ APA ANDA DAPAT ============ -->
+<section class="wa wa-panel wa-white wa-walk k-pages"><div class="wa-feat wa-f-pages">
+  <div class="wa-ft">
+    <p class="wa-eye">APA ANDA DAPAT</p>
+    <p class="wa-fh">Satu pautan untuk semua maklumat majlis anda.</p>
+    <p>Tarikh, masa, lokasi, aturcara dan RSVP tersusun dalam satu halaman, mudah dibuka di fon.</p>
+    <ul class="wa-ticks">
+      <li><span class="wa-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="k-term"><b class="k-md">Ringkas</b> – Tetamu terus nampak info penting</span></li>
+      <li><span class="wa-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="k-term"><b class="k-md">Cantik</b> – Tema elegan<span class="k-wide"> yang</span> ikut gaya majlis</span></li>
+      <li><span class="wa-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="k-term"><b class="k-md">Praktikal</b> – RSVP dan lokasi dalam satu klik</span></li>
+    </ul>
+  </div>
+  <div class="wa-fv"><div class="wa-pages">
+    <div class="wa-pg p1"><div class="slot wa-bk k-own"><div class="wa-bk-m"><img loading="lazy" decoding="async" class="k-page" src="assets/img/kad/butiran-500.webp" alt="Halaman butiran majlis: tarikh, masa, tempat dan tema pakaian"></div></div></div>
+    <div class="wa-pg p2"><div class="slot wa-bk k-own"><div class="wa-bk-m"><img loading="lazy" decoding="async" class="k-page" src="assets/img/kad/cover-maroon-500.webp" alt="Muka depan kad Walimatulurus Amir &amp; Sarah dalam warna maroon"></div></div></div>
+    <div class="wa-pg p3"><div class="slot wa-bk k-own"><div class="wa-bk-m"><img loading="lazy" decoding="async" class="k-page" src="assets/img/kad/rsvp-500.webp" alt="Borang RSVP di dalam kad"></div></div></div>
+  </div></div>
+</div></section>
+
+<!-- ============ GALERI WARNA (dinding kad bergerak) ============ -->
+<section class="wa wa-panel wa-studio k-wall" id="tema">
+  <div class="wa-wall" aria-hidden="true"><div class="wa-wrow">
+    <div class="wa-wcol"><div class="wa-wtrack wtrack" style="animation-duration:210s">
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/cover-navy.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/butiran-sage.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/rsvp-rose.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/aturcara-cream.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/lokasi-emerald.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/doa-lavender.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/cover-maroon.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/cover-navy.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/butiran-sage.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/rsvp-rose.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/aturcara-cream.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/lokasi-emerald.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/doa-lavender.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/cover-maroon.webp" alt=""></div></div>
+      </div></div>
+    <div class="wa-wcol"><div class="wa-wtrack wtrack" style="animation-duration:231s">
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/cover-terracotta.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/lokasi-navy.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/doa-sage.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/butiran-rose.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/rsvp-emerald.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/aturcara-maroon.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/cover-lavender.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/cover-terracotta.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/lokasi-navy.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/doa-sage.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/butiran-rose.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/rsvp-emerald.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/aturcara-maroon.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/cover-lavender.webp" alt=""></div></div>
+      </div></div>
+    <div class="wa-wcol"><div class="wa-wtrack wtrack" style="animation-duration:252s">
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/cover-emerald.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/rsvp-cream.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/aturcara-navy.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/lokasi-terracotta.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/butiran-lavender.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/doa-maroon.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/cover-sage.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/cover-emerald.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/rsvp-cream.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/aturcara-navy.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/lokasi-terracotta.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/butiran-lavender.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/doa-maroon.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/cover-sage.webp" alt=""></div></div>
+      </div></div>
+    <div class="wa-wcol"><div class="wa-wtrack wtrack" style="animation-duration:273s">
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/cover-rose.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/doa-navy.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/butiran-emerald.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/aturcara-terracotta.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/rsvp-sage.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/lokasi-cream.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/cover-cream.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/cover-rose.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/doa-navy.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/butiran-emerald.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/aturcara-terracotta.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/rsvp-sage.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/lokasi-cream.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/cover-cream.webp" alt=""></div></div>
+      </div></div>
+    <div class="wa-wcol"><div class="wa-wtrack wtrack" style="animation-duration:294s">
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/aturcara-lavender.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/butiran-maroon.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/doa-cream.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/lokasi-rose.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/rsvp-terracotta.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/butiran-navy.webp" alt=""></div></div>
+        <div class="wcover k-own"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/doa-emerald.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/aturcara-lavender.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/butiran-maroon.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/doa-cream.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/lokasi-rose.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/rsvp-terracotta.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/butiran-navy.webp" alt=""></div></div>
+        <div class="wcover k-own dup"><div class="wface"><img loading="lazy" decoding="async" src="assets/img/galeri/doa-emerald.webp" alt=""></div></div>
+      </div></div>
+  </div></div>
+  <i class="wa-wfade"></i><i class="wa-dots"></i>
+  <div class="wa-studio-copy">
+    <p class="wa-eye">Isi dalam kad</p>
+    <h2 class="wa-h k-flow">Lembut, gelap atau klasik, <br><span class="wa-red">warna pun boleh pilih.</span></h2>
+    <p class="wa-lead">Setiap halaman kad boleh ditukar warna supaya sepadan dengan tema majlis, baju pengantin dan pelamin anda. Pilih yang lembut, gelap atau klasik.</p>
+    <div class="wa-stats">
+      <div class="wa-stat"><b>6</b><small>halaman, dari<br>muka depan ke RSVP</small></div>
+      <div class="wa-stat"><b>8</b><small>pilihan warna<br>tema Klasik</small></div>
+      <div class="wa-stat"><b>1</b><small>pautan untuk<br>semua tetamu</small></div>
+    </div>
+    <a class="wa-btn wa-btn-white wa-btn-lg" href="#offer">Saya Nak Tempah SEKARANG <span class="wa-down"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+  </div>
+</section>
+
+<!-- ============ CUBA KITA KIRA ============ -->
+<section class="wa wa-panel wa-white wa-ways">
+  <div class="wa-c">
+    <div class="wa-ebw"><p class="wa-eye">Cuba kita kira</p></div>
+    <h2 class="wa-h ">Jom kita tengok berapa kita boleh<br><span class="wa-red">jimat bila guna Jom Datang.</span></h2>
+  </div>
+  <div class="wa-waylist">
+    <div class="wa-way"><b>Kad Cetak</b><span>Design, cetak &amp; sampul untuk 500 tetamu</span><em>RM500 - 1,500+</em></div>
+    <div class="wa-way"><b>Pos &amp; Penghantaran</b><span>Hantar kad ke saudara di kampung &amp; jauh</span><em>RM100 - 400+</em></div>
+    <div class="wa-way"><b>Masa Mengedar</b><span>Lipat, tulis nama &amp; edar satu-satu</span><em>Berminggu-minggu</em></div>
+    <div class="wa-way us"><b><span class="wa-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>Jom Datang</b><span>Satu pautan, kongsi di WhatsApp</span><em>RM49 sekali bayar</em></div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONI ============
+     CONTOH SAHAJA: gantikan dengan ulasan sebenar pelanggan anda.
+     Set kedua (aria-hidden) ialah salinan untuk animasi bergerak: kemas kini kedua-duanya. -->
+<section class="g2-plain ml-quotes" id="reviews">
+  <div class="g2-head">
+    <p class="g2-eb k-eye">APA KATA MEREKA</p>
+    <h2 class="g2-h2 g2-q">Kad cantik, tetamu senang, <br>pengantin pun tenang.</h2>
+    <a class="k-viewall" href="https://wa.me/60000000000?text=Hai%20Jom%20Datang%2C%20saya%20nak%20kongsi%20testimoni." target="_blank" rel="noopener">Kongsi testimoni anda →</a>
+  </div>
+  <div class="g2-mq g2-mq-fade"><div class="g2-mq-track" style="--dur:60s">
+    <div class="g2-mq-set">
+        <div class="g2-qc k-qlink">
+          <span class="g2-stars red sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg></span>
+          <p class="g2-qc-t">Tetamu cakap kad ni cantik sangat.</p>
+          <p>Mak pun pandai buka sendiri, terus tekan butang lokasi 😍</p>
+          <div class="g2-qc-w"><span class="k-ini" aria-hidden="true">A</span><div><b>Contoh Pelanggan</b><small>@pelanggan_1</small></div></div>
+        </div>
+        <div class="g2-qc k-qlink">
+          <span class="g2-stars red sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg></span>
+          <p class="g2-qc-t">RSVP masuk terus, tak payah kejar orang.</p>
+          <p>Senang nak kira lauk untuk berapa orang. Berbaloi!</p>
+          <div class="g2-qc-w"><span class="k-ini" aria-hidden="true">S</span><div><b>Contoh Pelanggan</b><small>@pelanggan_2</small></div></div>
+        </div>
+        <div class="g2-qc k-qlink">
+          <span class="g2-stars red sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg></span>
+          <p class="g2-qc-t">Siap cepat, warna ikut tema kami.</p>
+          <p>Sama macam warna baju nikah. Puas hati 👍</p>
+          <div class="g2-qc-w"><span class="k-ini" aria-hidden="true">N</span><div><b>Contoh Pelanggan</b><small>@pelanggan_3</small></div></div>
+        </div>
+        <div class="g2-qc k-qlink">
+          <span class="g2-stars red sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg></span>
+          <p class="g2-qc-t">Kongsi satu pautan je dalam group WhatsApp.</p>
+          <p>Saudara jauh pun dapat jemputan hari yang sama.</p>
+          <div class="g2-qc-w"><span class="k-ini" aria-hidden="true">H</span><div><b>Contoh Pelanggan</b><small>@pelanggan_4</small></div></div>
+        </div>
+        <div class="g2-qc k-qlink">
+          <span class="g2-stars red sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg></span>
+          <p class="g2-qc-t">Butang Google Maps sangat membantu.</p>
+          <p>Tahun ni takde siapa sesat cari dewan 😂</p>
+          <div class="g2-qc-w"><span class="k-ini" aria-hidden="true">Z</span><div><b>Contoh Pelanggan</b><small>@pelanggan_5</small></div></div>
+        </div>
+        <div class="g2-qc k-qlink">
+          <span class="g2-stars red sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg></span>
+          <p class="g2-qc-t">Jimat banyak berbanding kad cetak.</p>
+          <p>Duit lebih boleh tambah untuk doorgift.</p>
+          <div class="g2-qc-w"><span class="k-ini" aria-hidden="true">F</span><div><b>Contoh Pelanggan</b><small>@pelanggan_6</small></div></div>
+        </div>
+        <div class="g2-qc k-qlink">
+          <span class="g2-stars red sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg></span>
+          <p class="g2-qc-t">Highly recommended untuk bakal pengantin.</p>
+          <p>Proses tempah mudah, admin pun cepat balas.</p>
+          <div class="g2-qc-w"><span class="k-ini" aria-hidden="true">R</span><div><b>Contoh Pelanggan</b><small>@pelanggan_7</small></div></div>
+        </div>
+        <div class="g2-qc k-qlink">
+          <span class="g2-stars red sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg></span>
+          <p class="g2-qc-t">Tetamu boleh RSVP guna fon sendiri.</p>
+          <p>Takde app, takde login. Buka pautan terus isi borang.</p>
+          <div class="g2-qc-w"><span class="k-ini" aria-hidden="true">M</span><div><b>Contoh Pelanggan</b><small>@pelanggan_8</small></div></div>
+        </div>
+    </div>
+    <div class="g2-mq-set" aria-hidden="true">
+        <div class="g2-qc k-qlink" tabindex="-1">
+          <span class="g2-stars red sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg></span>
+          <p class="g2-qc-t">Tetamu cakap kad ni cantik sangat.</p>
+          <p>Mak pun pandai buka sendiri, terus tekan butang lokasi 😍</p>
+          <div class="g2-qc-w"><span class="k-ini" aria-hidden="true">A</span><div><b>Contoh Pelanggan</b><small>@pelanggan_1</small></div></div>
+        </div>
+        <div class="g2-qc k-qlink" tabindex="-1">
+          <span class="g2-stars red sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg></span>
+          <p class="g2-qc-t">RSVP masuk terus, tak payah kejar orang.</p>
+          <p>Senang nak kira lauk untuk berapa orang. Berbaloi!</p>
+          <div class="g2-qc-w"><span class="k-ini" aria-hidden="true">S</span><div><b>Contoh Pelanggan</b><small>@pelanggan_2</small></div></div>
+        </div>
+        <div class="g2-qc k-qlink" tabindex="-1">
+          <span class="g2-stars red sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg></span>
+          <p class="g2-qc-t">Siap cepat, warna ikut tema kami.</p>
+          <p>Sama macam warna baju nikah. Puas hati 👍</p>
+          <div class="g2-qc-w"><span class="k-ini" aria-hidden="true">N</span><div><b>Contoh Pelanggan</b><small>@pelanggan_3</small></div></div>
+        </div>
+        <div class="g2-qc k-qlink" tabindex="-1">
+          <span class="g2-stars red sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg></span>
+          <p class="g2-qc-t">Kongsi satu pautan je dalam group WhatsApp.</p>
+          <p>Saudara jauh pun dapat jemputan hari yang sama.</p>
+          <div class="g2-qc-w"><span class="k-ini" aria-hidden="true">H</span><div><b>Contoh Pelanggan</b><small>@pelanggan_4</small></div></div>
+        </div>
+        <div class="g2-qc k-qlink" tabindex="-1">
+          <span class="g2-stars red sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg></span>
+          <p class="g2-qc-t">Butang Google Maps sangat membantu.</p>
+          <p>Tahun ni takde siapa sesat cari dewan 😂</p>
+          <div class="g2-qc-w"><span class="k-ini" aria-hidden="true">Z</span><div><b>Contoh Pelanggan</b><small>@pelanggan_5</small></div></div>
+        </div>
+        <div class="g2-qc k-qlink" tabindex="-1">
+          <span class="g2-stars red sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg></span>
+          <p class="g2-qc-t">Jimat banyak berbanding kad cetak.</p>
+          <p>Duit lebih boleh tambah untuk doorgift.</p>
+          <div class="g2-qc-w"><span class="k-ini" aria-hidden="true">F</span><div><b>Contoh Pelanggan</b><small>@pelanggan_6</small></div></div>
+        </div>
+        <div class="g2-qc k-qlink" tabindex="-1">
+          <span class="g2-stars red sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg></span>
+          <p class="g2-qc-t">Highly recommended untuk bakal pengantin.</p>
+          <p>Proses tempah mudah, admin pun cepat balas.</p>
+          <div class="g2-qc-w"><span class="k-ini" aria-hidden="true">R</span><div><b>Contoh Pelanggan</b><small>@pelanggan_7</small></div></div>
+        </div>
+        <div class="g2-qc k-qlink" tabindex="-1">
+          <span class="g2-stars red sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 17.6l-6.2 3.6 1.6-6.9L2.1 9.6l7-.7z"></path></svg></span>
+          <p class="g2-qc-t">Tetamu boleh RSVP guna fon sendiri.</p>
+          <p>Takde app, takde login. Buka pautan terus isi borang.</p>
+          <div class="g2-qc-w"><span class="k-ini" aria-hidden="true">M</span><div><b>Contoh Pelanggan</b><small>@pelanggan_8</small></div></div>
+        </div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ============ APA NAK JADI (video demo RSVP) ============ -->
+<div class="cp"><section class="cp-panel cp-white cp-s02"><div class="cp-wrap cp-split">
+  <div>
+    <p class="cp-eye">APA NAK JADI</p>
+    <h2 class="k-2l">Majlis dah dekat,<br><span class="red">kad belum siap.</span></h2>
+    <p class="cp-lead">Ramai bakal pengantin sibuk urus dewan, katering dan baju sampai terlupa kad. Akhirnya kad dibuat ala kadar.</p>
+    <ul class="cp-checks">
+      <li><span class="cp-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="k-term"><b class="k-md">Pilih</b> – tema dan warna yang anda suka</span></li>
+      <li><span class="cp-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="k-term"><b class="k-md">Isi</b> – nama, tarikh dan lokasi majlis</span></li>
+      <li><span class="cp-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="k-term"><b class="k-md">Kongsi</b> – satu pautan ke semua tetamu</span></li>
+    </ul>
+  </div>
+  <div class="k-audyt">
+    <video data-autoplay muted loop playsinline preload="none" data-poster="assets/video/demo-poster.jpg" aria-label="Demo borang RSVP Jom Datang"><source src="assets/video/demo.mp4" type="video/mp4"></video>
+  </div>
+</div></section></div>
+
+<!-- ============ HARGA / PAKEJ ============
+     TUKAR: harga, senarai kandungan pakej dan pautan WhatsApp. -->
+<section id="offer" class="g2-dark ml-offer">
+  <i class="g2-dots"></i><i class="g2-grain"></i><div class="g2-glow"><i></i></div>
+  <div class="g2-in">
+  <div class="g2-head">
+    <p class="g2-upd"><span class="g2-ping"><i></i><i></i></span><span class="g2-upd-d">Tempah Kad</span></p>
+    <h2 class="g2-h2">Tak payah fikir panjang, <span class="red">tarikh majlis makin dekat.</span></h2>
+    <p class="g2-lead">Makin lama anda tunda, makin singkat masa tetamu nak susun jadual, dan makin susah nak kumpul RSVP.</p>
+  </div>
+  <ol class="g2-steps">
+    <li><span><b>1</b>Pilih</span></li>
+    <li><i></i><span><b>2</b>Isi</span></li>
+    <li><i></i><span><b>3</b><span class="k-wide">terus </span>kongsi</span></li>
+  </ol>
+  <div class="g2-plans">
+    <div class="g2-plan lite">
+      <span class="k-rib">HANGAT</span>
+      <div class="g2-plan-h"><p class="g2-eb">Kad Kahwin Digital</p></div>
+      <div class="g2-price"><b>RM49</b><s>[RM?????]</s></div>
+      <p class="g2-pn">Sekali bayar, kad siap untuk dikongsi</p>
+      <p class="g2-pd">Kad penuh, RSVP &amp; peta lokasi.</p>
+      <a class="g2-pbtn dark" href="https://wa.me/60000000000?text=Hai%20Jom%20Datang%2C%20saya%20nak%20tempah%20kad%20kahwin%20digital." target="_blank" rel="noopener">Tempah Kad · RM49 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+      <p class="g2-sec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v7c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V5z"></path><path d="m9 12 2 2 4-4"></path></svg>FPX, kad atau e-wallet</p>
+      <div class="g2-plan-l"><ul class="g2-list">
+        <li><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Satu kad digital penuh</span></li>
+        <li><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Pautan sendiri untuk dikongsi</span></li>
+        <li><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Bahasa Melayu &amp; English</span></li>
+        <li><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Borang RSVP dalam talian</span></li>
+        <li><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Butang Google Maps &amp; Waze</span></li>
+        <li><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Tarikh, masa &amp; aturcara majlis</span></li>
+        <li><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Mesra fon dan komputer</span></li>
+        <li><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Kemas kini maklumat percuma</span></li>
+        <li><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Kongsi terus di WhatsApp</span></li>
+      </ul></div>
+    </div>
+    <div class="g2-plan pro">
+      <i class="g2-dots"></i><i class="g2-grain"></i>
+      <div class="g2-plan-h"><p class="g2-eb">Pakej Premium</p><span class="g2-save">Hubungi Kami</span></div>
+      <div class="g2-price"><b>RM????</b><s>[RM?????]</s></div>
+      <p class="g2-pn">Design khas ikut tema majlis anda</p>
+      <p class="g2-pd">Mahu galeri gambar, muzik latar dan kad untuk dua majlis?</p>
+      <a class="g2-pbtn white" href="https://wa.me/60000000000?text=Hai%20Jom%20Datang%2C%20saya%20nak%20tanya%20tentang%20Pakej%20Premium." target="_blank" rel="noopener"><svg class="g2-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"></path></svg>Hubungi Sekarang</a>
+      <div class="g2-plan-l"><div class="g2-grp"><ul class="g2-list">
+        <li><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Design khas ikut tema majlis</span></li>
+        <li><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Galeri gambar pra-perkahwinan</span></li>
+        <li><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Muzik latar pilihan</span></li>
+        <li><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Kiraan detik ke hari majlis</span></li>
+        <li><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Senarai &amp; laporan RSVP</span></li>
+        <li><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Ucapan &amp; doa daripada tetamu</span></li>
+        <li><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Salam kaut digital</span></li>
+        <li><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Kad untuk majlis bertandang</span></li>
+        <li><span class="g2-ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Sokongan penuh sehingga hari majlis</span></li>
+      </ul></div></div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ SOALAN LAZIM ============ -->
+<section class="g2-plain ml-faq k-faq" id="faq"><div class="g2-in g2-fqs">
+  <div class="g2-fq-l">
+    <p class="g2-eb">FAQ</p>
+    <h2 class="g2-h2">Soalan sebelum<br>anda tempah kad.</h2>
+    <p class="g2-lead">Soalan yang paling kerap pasangan tanya sebelum tempah.</p>
+    <a class="g2-btn g2-btn-red " href="#offer">Tempah Kad · RM49 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+  </div>
+  <div class="g2-faq">
+    <div class="g2-fq open">
+      <button type="button" aria-expanded="true"><span>Tetamu perlu muat turun aplikasi ke untuk buka kad?</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></i></button>
+      <div class="g2-fa"><div><p>Tak perlu. Kad dibuka terus dalam pelayar fon atau komputer melalui satu pautan, sama macam buka laman web biasa. Tetamu tak perlu daftar akaun, log masuk atau muat turun apa-apa untuk isi RSVP.</p></div></div>
+    </div>
+    <div class="g2-fq">
+      <button type="button" aria-expanded="false"><span>Boleh kongsi kad di WhatsApp dan media sosial?</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></i></button>
+      <div class="g2-fa"><div><p>Boleh. Anda cuma salin pautan kad dan kongsi di WhatsApp, Telegram, Facebook atau Instagram.</p></div></div>
+    </div>
+    <div class="g2-fq">
+      <button type="button" aria-expanded="false"><span>Macam mana tetamu nak RSVP?</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></i></button>
+      <div class="g2-fa"><div><p>Tetamu isi nama, status kehadiran dan bilangan orang dalam borang RSVP di dalam kad itu sendiri. Anda boleh semak senarai tetamu bila-bila masa.</p></div></div>
+    </div>
+    <div class="g2-fq">
+      <button type="button" aria-expanded="false"><span>Boleh tukar maklumat majlis selepas kad dikongsi kepada tetamu?</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></i></button>
+      <div class="g2-fa"><div><p>Boleh. Kalau tarikh, masa atau lokasi berubah, kami kemas kini kad dan pautan yang sama terus memaparkan maklumat terbaru.</p></div></div>
+    </div>
+    <div class="g2-fq">
+      <button type="button" aria-expanded="false"><span>Macam mana nak bayar? Boleh buat pindahan manual?</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></i></button>
+      <div class="g2-fa"><div><p>Boleh bayar dengan FPX, kad atau e-wallet, atau pindahan manual kalau anda lebih suka. Kalau dah bayar tapi belum terima kad, <a href="https://wa.me/60000000000?text=Hai%20Jom%20Datang%2C%20saya%20ada%20soalan%20tentang%20kad%20digital." target="_blank" rel="noopener">hubungi kami</a> terus.</p></div></div>
+    </div>
+    <div class="g2-fq">
+      <button type="button" aria-expanded="false"><span>Boleh buat kad untuk majlis lain selain kahwin?</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></i></button>
+      <div class="g2-fa"><div><p>Boleh. Kami juga buat kad untuk majlis bertunang, aqiqah, hari jadi dan kesyukuran. <a href="https://wa.me/60000000000?text=Hai%20Jom%20Datang%2C%20saya%20ada%20soalan%20tentang%20kad%20digital." target="_blank" rel="noopener">Hubungi kami</a>.</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ TEMA AKAN DATANG ============ -->
+<section class="g2-dark ml-skills">
+  <i class="g2-grain"></i><div class="g2-glow"><i></i></div>
+  <div class="g2-in">
+  <div class="g2-head">
+    <span class="g2-badge">Akan datang</span>
+    <h2 class="g2-h2">Satu tema dah siap,<br><span class="red">empat lagi menyusul.</span></h2>
+    <p class="g2-lead">Tema Klasik ialah yang pertama dalam koleksi ni. Ada banyak lagi tema menyusul insyaAllah, ikut permintaan pasangan.</p>
+  </div>
+  <div class="g2-fan5-w">
+    <div class="g2-fan5 f0"><div class="slot g2-cv k-own"><div class="book k-cover k-soon"><img loading="lazy" decoding="async" src="assets/img/tema/songket.webp" alt="Kulit kad Tema Songket"><span class="k-ribbon">Coming Soon</span></div></div></div>
+    <div class="g2-fan5 f1"><div class="slot g2-cv k-own"><div class="book k-cover k-soon"><img loading="lazy" decoding="async" src="assets/img/tema/pastel.webp" alt="Kulit kad Tema Bunga Pastel"><span class="k-ribbon">Coming Soon</span></div></div></div>
+    <div class="g2-fan5 f2"><div class="slot g2-cv k-own"><div class="book k-cover"><img loading="lazy" decoding="async" src="assets/img/tema/klasik.webp" alt="Kulit kad Tema Klasik"></div></div></div>
+    <div class="g2-fan5 f3"><div class="slot g2-cv k-own"><div class="book k-cover k-soon"><img loading="lazy" decoding="async" src="assets/img/tema/moden.webp" alt="Kulit kad Tema Moden"><span class="k-ribbon">Coming Soon</span></div></div></div>
+    <div class="g2-fan5 f4"><div class="slot g2-cv k-own"><div class="book k-cover k-soon"><img loading="lazy" decoding="async" src="assets/img/tema/botani.webp" alt="Kulit kad Tema Taman Botani"><span class="k-ribbon">Coming Soon</span></div></div></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ DIALOG CONTOH KAD ============ -->
+<dialog class="kp-dlg" id="contoh-kad" aria-label="Contoh kad percuma · Tema Klasik">
+  <form method="dialog"><button class="kp-dlg-x" aria-label="Tutup"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 7.5l9 9M16.5 7.5l-9 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path></svg></button></form>
+  <div class="kp-dlg-body">
+    <div class="kp-dlg-pages">
+      <img src="assets/img/kad/cover.webp" alt="Contoh kad, halaman 1: Muka depan" width="880" height="1245" loading="lazy">
+      <img src="assets/img/kad/doa.webp" alt="Contoh kad, halaman 2: Jemputan" width="880" height="1245" loading="lazy">
+      <img src="assets/img/kad/butiran.webp" alt="Contoh kad, halaman 3: Butiran majlis" width="880" height="1245" loading="lazy">
+      <img src="assets/img/kad/aturcara.webp" alt="Contoh kad, halaman 4: Aturcara" width="880" height="1245" loading="lazy">
+      <img src="assets/img/kad/lokasi.webp" alt="Contoh kad, halaman 5: Lokasi" width="880" height="1245" loading="lazy">
+      <img src="assets/img/kad/rsvp.webp" alt="Contoh kad, halaman 6: RSVP" width="880" height="1245" loading="lazy">
+    </div>
+    <div class="kp-dlg-cta">
+      <a class="g2-btn g2-btn-ghost" href="contoh/amir-sarah/">Buka kad contoh interaktif <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+      <a class="g2-btn g2-btn-red" href="#offer" data-close>Tempah Kad · RM49 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+    </div>
+  </div>
+</dialog>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer"><div class="wrap" style="max-width:1300px">
+  <div class="cols">
+    <div>
+      <a class="logo" href="./"><svg viewBox="0 -1640 15842 1790" role="img" aria-label="Jom Datang"><use href="#logo-jd"></use></svg></a>
+      <p class="foot-line">Jemput dengan mudah, raikan dengan tenang. Kad digital untuk setiap majlis bermakna.</p>
+      <a class="btn btn-red" href="#offer">Tempah Kad · RM49 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+    </div>
+    <!-- TUKAR: nama dan alamat perniagaan anda -->
+    <div class="k-studio">
+      <h2>Jom Datang</h2>
+      <address>Alamat perniagaan anda<br>Jalan Contoh, Taman Contoh<br>00000 Bandar, Negeri</address>
+    </div>
+    <div>
+      <h2>Kad</h2>
+      <ul>
+        <li><a href="#offer">Tempah kad</a></li>
+        <li><a href="#contoh-kad">Lihat contoh kad</a></li>
+        <li><a href="#tema">Pilihan warna</a></li>
+        <li><a href="#reviews">Testimoni</a></li>
+        <li><a href="#offer">Harga</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Majlis</h2>
+      <ul>
+        <li><a href="https://wa.me/60000000000?text=Hai%20Jom%20Datang%2C%20saya%20nak%20tempah%20kad%20untuk%20majlis%20walimatulurus." target="_blank" rel="noopener">Walimatulurus</a></li>
+        <li><a href="https://wa.me/60000000000?text=Hai%20Jom%20Datang%2C%20saya%20nak%20tempah%20kad%20untuk%20majlis%20bertunang." target="_blank" rel="noopener">Bertunang</a></li>
+        <li><a href="https://wa.me/60000000000?text=Hai%20Jom%20Datang%2C%20saya%20nak%20tempah%20kad%20untuk%20majlis%20aqiqah." target="_blank" rel="noopener">Aqiqah</a></li>
+        <li><a href="https://wa.me/60000000000?text=Hai%20Jom%20Datang%2C%20saya%20nak%20tempah%20kad%20untuk%20majlis%20kesyukuran." target="_blank" rel="noopener">Kesyukuran</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Bantuan</h2>
+      <ul>
+        <li><a href="#faq">Soalan lazim</a></li>
+        <li><a href="https://wa.me/60000000000?text=Hai%20Jom%20Datang%2C%20saya%20ada%20soalan%20tentang%20kad%20digital." target="_blank" rel="noopener">Hubungi kami</a></li>
+        <li><a href="contoh/amir-sarah/">Kad contoh</a></li>
+      </ul>
+    </div>
+  </div>
+  <!-- TUKAR: nama syarikat dan nombor pendaftaran SSM anda -->
+  <div class="legal">
+    <span>© 2026 Jom Datang · Nama Syarikat (No. SSM). Hak cipta terpelihara.</span>
+    <div><a href="#offer">Harga</a><a href="#faq">Soalan Lazim</a><a href="contoh/amir-sarah/">Kad Contoh</a><a href="https://wa.me/60000000000?text=Hai%20Jom%20Datang%2C%20saya%20ada%20soalan%20tentang%20kad%20digital." target="_blank" rel="noopener">Hubungi</a></div>
+  </div>
+</div><div class="wordmark" data-w="jomdatang" aria-hidden="true"></div></footer>
 </body>
 </html>
